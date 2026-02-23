@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="brainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Brain outline -->
+  <path d="M50 15 C30 15, 20 25, 20 40 C20 45, 22 50, 25 53 C22 56, 20 60, 20 65 C20 75, 28 85, 50 85 C72 85, 80 75, 80 65 C80 60, 78 56, 75 53 C78 50, 80 45, 80 40 C80 25, 70 15, 50 15 Z"
+        fill="url(#brainGrad)" stroke="white" stroke-width="2"/>
+
+  <!-- Brain details -->
+  <path d="M35 35 Q40 30, 45 35 T55 35" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M30 50 Q35 45, 40 50 T50 50" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M55 50 Q60 45, 65 50 T75 50" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M35 65 Q40 60, 45 65 T55 65" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Lightning bolt for "brain power" -->
+  <path d="M65 30 L60 42 L67 42 L62 55 L70 40 L63 40 Z" fill="#FFD700" stroke="white" stroke-width="1"/>
+</svg>
